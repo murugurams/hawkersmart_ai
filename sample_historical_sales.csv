@@ -1,0 +1,688 @@
+Date,Hawker_Centre,Stall,Meal_Period,Item,Sold,Prepared
+2026-11-16,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Char Kway Teow,13,13
+2026-11-16,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Chicken Rice,25,26
+2026-11-16,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fishball Noodles,18,19
+2026-11-16,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fried Bee Hoon,19,19
+2026-11-16,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Nasi Lemak,59,61
+2026-11-16,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Vegetarian Rice,16,17
+2026-11-16,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Char Kway Teow,43,43
+2026-11-16,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Chicken Rice,72,73
+2026-11-16,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fishball Noodles,35,38
+2026-11-16,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fried Bee Hoon,28,30
+2026-11-16,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Nasi Lemak,19,20
+2026-11-16,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Vegetarian Rice,31,31
+2026-11-16,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Char Kway Teow,32,33
+2026-11-16,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Chicken Rice,81,84
+2026-11-16,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fishball Noodles,37,37
+2026-11-16,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fried Bee Hoon,27,29
+2026-11-16,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Nasi Lemak,40,41
+2026-11-16,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Vegetarian Rice,28,29
+2026-11-16,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Char Kway Teow,12,12
+2026-11-16,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Chicken Rice,19,20
+2026-11-16,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fishball Noodles,15,15
+2026-11-16,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fried Bee Hoon,16,17
+2026-11-16,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Nasi Lemak,46,46
+2026-11-16,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Vegetarian Rice,17,17
+2026-11-16,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Char Kway Teow,41,44
+2026-11-16,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Chicken Rice,53,54
+2026-11-16,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fishball Noodles,31,32
+2026-11-16,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fried Bee Hoon,24,24
+2026-11-16,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Nasi Lemak,15,16
+2026-11-16,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Vegetarian Rice,29,31
+2026-11-16,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Char Kway Teow,30,32
+2026-11-16,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Chicken Rice,63,67
+2026-11-16,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fishball Noodles,31,32
+2026-11-16,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fried Bee Hoon,23,24
+2026-11-16,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Nasi Lemak,30,31
+2026-11-16,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Vegetarian Rice,30,32
+2026-11-17,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Char Kway Teow,13,13
+2026-11-17,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Chicken Rice,24,25
+2026-11-17,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fishball Noodles,17,17
+2026-11-17,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fried Bee Hoon,21,23
+2026-11-17,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Nasi Lemak,56,58
+2026-11-17,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Vegetarian Rice,16,17
+2026-11-17,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Char Kway Teow,46,46
+2026-11-17,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Chicken Rice,66,71
+2026-11-17,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fishball Noodles,37,38
+2026-11-17,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fried Bee Hoon,28,29
+2026-11-17,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Nasi Lemak,19,19
+2026-11-17,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Vegetarian Rice,31,32
+2026-11-17,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Char Kway Teow,35,36
+2026-11-17,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Chicken Rice,99,99
+2026-11-17,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fishball Noodles,44,48
+2026-11-17,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fried Bee Hoon,31,32
+2026-11-17,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Nasi Lemak,46,48
+2026-11-17,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Vegetarian Rice,32,35
+2026-11-17,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Char Kway Teow,10,11
+2026-11-17,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Chicken Rice,18,18
+2026-11-17,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fishball Noodles,15,16
+2026-11-17,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fried Bee Hoon,16,16
+2026-11-17,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Nasi Lemak,45,45
+2026-11-17,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Vegetarian Rice,16,16
+2026-11-17,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Char Kway Teow,39,40
+2026-11-17,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Chicken Rice,50,52
+2026-11-17,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fishball Noodles,30,30
+2026-11-17,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fried Bee Hoon,22,24
+2026-11-17,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Nasi Lemak,16,16
+2026-11-17,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Vegetarian Rice,29,29
+2026-11-17,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Char Kway Teow,33,35
+2026-11-17,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Chicken Rice,75,76
+2026-11-17,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fishball Noodles,35,36
+2026-11-17,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fried Bee Hoon,23,24
+2026-11-17,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Nasi Lemak,35,36
+2026-11-17,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Vegetarian Rice,34,37
+2026-11-18,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Char Kway Teow,12,13
+2026-11-18,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Chicken Rice,26,28
+2026-11-18,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fishball Noodles,18,18
+2026-11-18,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fried Bee Hoon,19,19
+2026-11-18,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Nasi Lemak,58,59
+2026-11-18,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Vegetarian Rice,16,17
+2026-11-18,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Char Kway Teow,42,45
+2026-11-18,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Chicken Rice,75,76
+2026-11-18,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fishball Noodles,37,38
+2026-11-18,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fried Bee Hoon,26,27
+2026-11-18,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Nasi Lemak,18,19
+2026-11-18,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Vegetarian Rice,28,28
+2026-11-18,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Char Kway Teow,34,37
+2026-11-18,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Chicken Rice,97,98
+2026-11-18,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fishball Noodles,47,47
+2026-11-18,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fried Bee Hoon,31,32
+2026-11-18,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Nasi Lemak,44,46
+2026-11-18,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Vegetarian Rice,35,36
+2026-11-18,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Char Kway Teow,12,13
+2026-11-18,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Chicken Rice,18,18
+2026-11-18,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fishball Noodles,14,15
+2026-11-18,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fried Bee Hoon,17,17
+2026-11-18,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Nasi Lemak,48,51
+2026-11-18,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Vegetarian Rice,16,16
+2026-11-18,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Char Kway Teow,44,48
+2026-11-18,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Chicken Rice,51,51
+2026-11-18,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fishball Noodles,30,32
+2026-11-18,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fried Bee Hoon,25,27
+2026-11-18,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Nasi Lemak,15,15
+2026-11-18,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Vegetarian Rice,28,28
+2026-11-18,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Char Kway Teow,33,34
+2026-11-18,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Chicken Rice,70,73
+2026-11-18,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fishball Noodles,37,38
+2026-11-18,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fried Bee Hoon,26,28
+2026-11-18,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Nasi Lemak,34,36
+2026-11-18,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Vegetarian Rice,31,32
+2026-11-19,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Char Kway Teow,13,14
+2026-11-19,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Chicken Rice,24,25
+2026-11-19,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fishball Noodles,19,20
+2026-11-19,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fried Bee Hoon,21,21
+2026-11-19,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Nasi Lemak,55,56
+2026-11-19,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Vegetarian Rice,16,17
+2026-11-19,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Char Kway Teow,43,44
+2026-11-19,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Chicken Rice,71,74
+2026-11-19,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fishball Noodles,39,40
+2026-11-19,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fried Bee Hoon,29,30
+2026-11-19,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Nasi Lemak,19,19
+2026-11-19,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Vegetarian Rice,28,28
+2026-11-19,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Char Kway Teow,34,37
+2026-11-19,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Chicken Rice,94,95
+2026-11-19,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fishball Noodles,48,52
+2026-11-19,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fried Bee Hoon,31,33
+2026-11-19,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Nasi Lemak,43,43
+2026-11-19,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Vegetarian Rice,34,37
+2026-11-19,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Char Kway Teow,11,12
+2026-11-19,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Chicken Rice,17,17
+2026-11-19,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fishball Noodles,14,14
+2026-11-19,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fried Bee Hoon,18,18
+2026-11-19,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Nasi Lemak,50,50
+2026-11-19,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Vegetarian Rice,17,17
+2026-11-19,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Char Kway Teow,40,40
+2026-11-19,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Chicken Rice,50,53
+2026-11-19,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fishball Noodles,31,32
+2026-11-19,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fried Bee Hoon,22,24
+2026-11-19,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Nasi Lemak,15,16
+2026-11-19,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Vegetarian Rice,31,31
+2026-11-19,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Char Kway Teow,34,34
+2026-11-19,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Chicken Rice,71,74
+2026-11-19,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fishball Noodles,38,41
+2026-11-19,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fried Bee Hoon,26,26
+2026-11-19,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Nasi Lemak,35,37
+2026-11-19,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Vegetarian Rice,34,34
+2026-11-20,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Char Kway Teow,12,12
+2026-11-20,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Chicken Rice,24,26
+2026-11-20,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fishball Noodles,18,18
+2026-11-20,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fried Bee Hoon,20,22
+2026-11-20,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Nasi Lemak,60,61
+2026-11-20,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Vegetarian Rice,16,16
+2026-11-20,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Char Kway Teow,46,47
+2026-11-20,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Chicken Rice,74,79
+2026-11-20,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fishball Noodles,39,42
+2026-11-20,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fried Bee Hoon,27,29
+2026-11-20,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Nasi Lemak,22,22
+2026-11-20,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Vegetarian Rice,32,34
+2026-11-20,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Char Kway Teow,37,37
+2026-11-20,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Chicken Rice,98,105
+2026-11-20,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fishball Noodles,43,45
+2026-11-20,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fried Bee Hoon,33,36
+2026-11-20,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Nasi Lemak,45,45
+2026-11-20,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Vegetarian Rice,32,35
+2026-11-20,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Char Kway Teow,10,11
+2026-11-20,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Chicken Rice,18,18
+2026-11-20,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fishball Noodles,14,15
+2026-11-20,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fried Bee Hoon,16,16
+2026-11-20,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Nasi Lemak,42,44
+2026-11-20,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Vegetarian Rice,18,19
+2026-11-20,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Char Kway Teow,43,43
+2026-11-20,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Chicken Rice,57,59
+2026-11-20,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fishball Noodles,34,36
+2026-11-20,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fried Bee Hoon,25,25
+2026-11-20,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Nasi Lemak,16,16
+2026-11-20,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Vegetarian Rice,33,35
+2026-11-20,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Char Kway Teow,36,37
+2026-11-20,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Chicken Rice,69,72
+2026-11-20,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fishball Noodles,39,41
+2026-11-20,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fried Bee Hoon,25,25
+2026-11-20,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Nasi Lemak,36,38
+2026-11-20,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Vegetarian Rice,33,33
+2026-11-21,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Char Kway Teow,12,13
+2026-11-21,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Chicken Rice,25,27
+2026-11-21,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fishball Noodles,20,21
+2026-11-21,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fried Bee Hoon,20,20
+2026-11-21,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Nasi Lemak,64,67
+2026-11-21,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Vegetarian Rice,17,18
+2026-11-21,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Char Kway Teow,52,55
+2026-11-21,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Chicken Rice,84,85
+2026-11-21,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fishball Noodles,42,45
+2026-11-21,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fried Bee Hoon,32,34
+2026-11-21,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Nasi Lemak,22,24
+2026-11-21,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Vegetarian Rice,36,38
+2026-11-21,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Char Kway Teow,40,40
+2026-11-21,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Chicken Rice,109,109
+2026-11-21,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fishball Noodles,53,56
+2026-11-21,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fried Bee Hoon,36,39
+2026-11-21,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Nasi Lemak,53,54
+2026-11-21,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Vegetarian Rice,42,42
+2026-11-21,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Char Kway Teow,11,11
+2026-11-21,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Chicken Rice,20,22
+2026-11-21,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fishball Noodles,14,14
+2026-11-21,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fried Bee Hoon,17,17
+2026-11-21,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Nasi Lemak,51,53
+2026-11-21,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Vegetarian Rice,17,17
+2026-11-21,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Char Kway Teow,48,49
+2026-11-21,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Chicken Rice,65,67
+2026-11-21,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fishball Noodles,36,36
+2026-11-21,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fried Bee Hoon,27,29
+2026-11-21,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Nasi Lemak,19,20
+2026-11-21,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Vegetarian Rice,37,38
+2026-11-21,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Char Kway Teow,38,38
+2026-11-21,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Chicken Rice,79,82
+2026-11-21,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fishball Noodles,46,49
+2026-11-21,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fried Bee Hoon,29,31
+2026-11-21,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Nasi Lemak,41,42
+2026-11-21,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Vegetarian Rice,43,46
+2026-11-22,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Char Kway Teow,13,14
+2026-11-22,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Chicken Rice,24,25
+2026-11-22,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fishball Noodles,19,20
+2026-11-22,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fried Bee Hoon,22,22
+2026-11-22,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Nasi Lemak,57,61
+2026-11-22,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Vegetarian Rice,16,17
+2026-11-22,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Char Kway Teow,46,49
+2026-11-22,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Chicken Rice,83,84
+2026-11-22,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fishball Noodles,43,45
+2026-11-22,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fried Bee Hoon,33,35
+2026-11-22,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Nasi Lemak,23,24
+2026-11-22,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Vegetarian Rice,32,33
+2026-11-22,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Char Kway Teow,44,48
+2026-11-22,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Chicken Rice,107,108
+2026-11-22,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fishball Noodles,52,55
+2026-11-22,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fried Bee Hoon,34,37
+2026-11-22,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Nasi Lemak,56,60
+2026-11-22,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Vegetarian Rice,39,41
+2026-11-22,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Char Kway Teow,12,12
+2026-11-22,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Chicken Rice,18,19
+2026-11-22,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fishball Noodles,15,15
+2026-11-22,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fried Bee Hoon,18,19
+2026-11-22,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Nasi Lemak,43,43
+2026-11-22,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Vegetarian Rice,17,18
+2026-11-22,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Char Kway Teow,45,46
+2026-11-22,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Chicken Rice,61,61
+2026-11-22,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fishball Noodles,36,38
+2026-11-22,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fried Bee Hoon,29,31
+2026-11-22,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Nasi Lemak,17,18
+2026-11-22,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Vegetarian Rice,37,40
+2026-11-22,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Char Kway Teow,37,39
+2026-11-22,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Chicken Rice,86,92
+2026-11-22,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fishball Noodles,44,44
+2026-11-22,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fried Bee Hoon,30,30
+2026-11-22,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Nasi Lemak,42,45
+2026-11-22,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Vegetarian Rice,38,41
+2026-11-23,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Char Kway Teow,12,12
+2026-11-23,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Chicken Rice,26,27
+2026-11-23,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fishball Noodles,18,19
+2026-11-23,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fried Bee Hoon,22,22
+2026-11-23,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Nasi Lemak,65,65
+2026-11-23,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Vegetarian Rice,17,17
+2026-11-23,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Char Kway Teow,47,50
+2026-11-23,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Chicken Rice,71,75
+2026-11-23,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fishball Noodles,37,39
+2026-11-23,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fried Bee Hoon,28,30
+2026-11-23,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Nasi Lemak,20,20
+2026-11-23,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Vegetarian Rice,31,31
+2026-11-23,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Char Kway Teow,31,31
+2026-11-23,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Chicken Rice,80,83
+2026-11-23,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fishball Noodles,40,42
+2026-11-23,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fried Bee Hoon,28,28
+2026-11-23,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Nasi Lemak,36,37
+2026-11-23,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Vegetarian Rice,27,27
+2026-11-23,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Char Kway Teow,11,12
+2026-11-23,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Chicken Rice,19,19
+2026-11-23,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fishball Noodles,16,17
+2026-11-23,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fried Bee Hoon,17,17
+2026-11-23,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Nasi Lemak,46,47
+2026-11-23,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Vegetarian Rice,16,16
+2026-11-23,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Char Kway Teow,44,46
+2026-11-23,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Chicken Rice,56,60
+2026-11-23,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fishball Noodles,30,32
+2026-11-23,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fried Bee Hoon,23,24
+2026-11-23,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Nasi Lemak,15,16
+2026-11-23,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Vegetarian Rice,29,31
+2026-11-23,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Char Kway Teow,27,27
+2026-11-23,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Chicken Rice,68,72
+2026-11-23,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fishball Noodles,34,37
+2026-11-23,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fried Bee Hoon,22,24
+2026-11-23,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Nasi Lemak,30,31
+2026-11-23,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Vegetarian Rice,31,33
+2026-11-24,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Char Kway Teow,11,12
+2026-11-24,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Chicken Rice,25,25
+2026-11-24,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fishball Noodles,19,19
+2026-11-24,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fried Bee Hoon,19,19
+2026-11-24,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Nasi Lemak,63,67
+2026-11-24,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Vegetarian Rice,15,16
+2026-11-24,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Char Kway Teow,47,48
+2026-11-24,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Chicken Rice,76,79
+2026-11-24,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fishball Noodles,38,39
+2026-11-24,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fried Bee Hoon,30,31
+2026-11-24,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Nasi Lemak,18,18
+2026-11-24,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Vegetarian Rice,31,32
+2026-11-24,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Char Kway Teow,35,37
+2026-11-24,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Chicken Rice,103,106
+2026-11-24,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fishball Noodles,45,49
+2026-11-24,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fried Bee Hoon,31,32
+2026-11-24,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Nasi Lemak,44,44
+2026-11-24,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Vegetarian Rice,35,37
+2026-11-24,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Char Kway Teow,11,11
+2026-11-24,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Chicken Rice,21,21
+2026-11-24,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fishball Noodles,16,16
+2026-11-24,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fried Bee Hoon,16,16
+2026-11-24,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Nasi Lemak,47,47
+2026-11-24,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Vegetarian Rice,16,17
+2026-11-24,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Char Kway Teow,41,43
+2026-11-24,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Chicken Rice,54,56
+2026-11-24,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fishball Noodles,33,33
+2026-11-24,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fried Bee Hoon,24,24
+2026-11-24,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Nasi Lemak,15,16
+2026-11-24,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Vegetarian Rice,30,31
+2026-11-24,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Char Kway Teow,32,35
+2026-11-24,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Chicken Rice,71,76
+2026-11-24,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fishball Noodles,42,42
+2026-11-24,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fried Bee Hoon,25,25
+2026-11-24,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Nasi Lemak,32,32
+2026-11-24,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Vegetarian Rice,33,33
+2026-11-25,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Char Kway Teow,12,12
+2026-11-25,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Chicken Rice,29,31
+2026-11-25,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fishball Noodles,18,18
+2026-11-25,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fried Bee Hoon,20,22
+2026-11-25,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Nasi Lemak,62,65
+2026-11-25,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Vegetarian Rice,17,18
+2026-11-25,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Char Kway Teow,41,43
+2026-11-25,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Chicken Rice,75,75
+2026-11-25,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fishball Noodles,39,39
+2026-11-25,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fried Bee Hoon,31,33
+2026-11-25,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Nasi Lemak,19,21
+2026-11-25,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Vegetarian Rice,28,29
+2026-11-25,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Char Kway Teow,38,41
+2026-11-25,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Chicken Rice,95,98
+2026-11-25,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fishball Noodles,45,47
+2026-11-25,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fried Bee Hoon,31,33
+2026-11-25,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Nasi Lemak,47,49
+2026-11-25,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Vegetarian Rice,34,35
+2026-11-25,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Char Kway Teow,11,11
+2026-11-25,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Chicken Rice,16,17
+2026-11-25,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fishball Noodles,14,15
+2026-11-25,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fried Bee Hoon,18,18
+2026-11-25,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Nasi Lemak,52,56
+2026-11-25,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Vegetarian Rice,16,16
+2026-11-25,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Char Kway Teow,40,41
+2026-11-25,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Chicken Rice,57,60
+2026-11-25,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fishball Noodles,31,32
+2026-11-25,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fried Bee Hoon,24,24
+2026-11-25,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Nasi Lemak,17,17
+2026-11-25,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Vegetarian Rice,30,31
+2026-11-25,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Char Kway Teow,35,37
+2026-11-25,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Chicken Rice,74,78
+2026-11-25,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fishball Noodles,41,44
+2026-11-25,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fried Bee Hoon,27,27
+2026-11-25,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Nasi Lemak,37,37
+2026-11-25,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Vegetarian Rice,33,35
+2026-11-26,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Char Kway Teow,11,11
+2026-11-26,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Chicken Rice,24,24
+2026-11-26,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fishball Noodles,20,22
+2026-11-26,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fried Bee Hoon,20,20
+2026-11-26,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Nasi Lemak,60,65
+2026-11-26,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Vegetarian Rice,16,16
+2026-11-26,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Char Kway Teow,46,49
+2026-11-26,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Chicken Rice,74,80
+2026-11-26,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fishball Noodles,37,38
+2026-11-26,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fried Bee Hoon,29,31
+2026-11-26,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Nasi Lemak,20,22
+2026-11-26,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Vegetarian Rice,29,30
+2026-11-26,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Char Kway Teow,37,38
+2026-11-26,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Chicken Rice,91,97
+2026-11-26,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fishball Noodles,46,49
+2026-11-26,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fried Bee Hoon,31,33
+2026-11-26,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Nasi Lemak,46,50
+2026-11-26,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Vegetarian Rice,36,37
+2026-11-26,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Char Kway Teow,11,11
+2026-11-26,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Chicken Rice,18,19
+2026-11-26,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fishball Noodles,16,16
+2026-11-26,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fried Bee Hoon,18,18
+2026-11-26,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Nasi Lemak,46,48
+2026-11-26,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Vegetarian Rice,17,17
+2026-11-26,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Char Kway Teow,44,48
+2026-11-26,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Chicken Rice,54,57
+2026-11-26,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fishball Noodles,27,27
+2026-11-26,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fried Bee Hoon,25,27
+2026-11-26,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Nasi Lemak,17,18
+2026-11-26,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Vegetarian Rice,30,32
+2026-11-26,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Char Kway Teow,35,36
+2026-11-26,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Chicken Rice,77,78
+2026-11-26,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fishball Noodles,38,39
+2026-11-26,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fried Bee Hoon,24,24
+2026-11-26,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Nasi Lemak,35,35
+2026-11-26,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Vegetarian Rice,33,34
+2026-11-27,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Char Kway Teow,12,13
+2026-11-27,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Chicken Rice,24,24
+2026-11-27,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fishball Noodles,20,20
+2026-11-27,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fried Bee Hoon,21,22
+2026-11-27,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Nasi Lemak,64,64
+2026-11-27,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Vegetarian Rice,17,18
+2026-11-27,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Char Kway Teow,52,53
+2026-11-27,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Chicken Rice,71,72
+2026-11-27,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fishball Noodles,41,42
+2026-11-27,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fried Bee Hoon,30,31
+2026-11-27,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Nasi Lemak,20,21
+2026-11-27,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Vegetarian Rice,34,37
+2026-11-27,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Char Kway Teow,34,35
+2026-11-27,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Chicken Rice,109,118
+2026-11-27,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fishball Noodles,44,48
+2026-11-27,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fried Bee Hoon,30,30
+2026-11-27,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Nasi Lemak,45,48
+2026-11-27,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Vegetarian Rice,36,39
+2026-11-27,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Char Kway Teow,11,12
+2026-11-27,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Chicken Rice,17,18
+2026-11-27,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fishball Noodles,15,16
+2026-11-27,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fried Bee Hoon,18,19
+2026-11-27,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Nasi Lemak,44,44
+2026-11-27,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Vegetarian Rice,17,18
+2026-11-27,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Char Kway Teow,39,41
+2026-11-27,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Chicken Rice,57,60
+2026-11-27,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fishball Noodles,33,35
+2026-11-27,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fried Bee Hoon,30,31
+2026-11-27,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Nasi Lemak,16,17
+2026-11-27,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Vegetarian Rice,33,35
+2026-11-27,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Char Kway Teow,33,34
+2026-11-27,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Chicken Rice,76,82
+2026-11-27,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fishball Noodles,37,39
+2026-11-27,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fried Bee Hoon,26,26
+2026-11-27,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Nasi Lemak,39,39
+2026-11-27,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Vegetarian Rice,34,34
+2026-11-28,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Char Kway Teow,13,14
+2026-11-28,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Chicken Rice,25,26
+2026-11-28,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fishball Noodles,19,20
+2026-11-28,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fried Bee Hoon,19,20
+2026-11-28,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Nasi Lemak,62,67
+2026-11-28,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Vegetarian Rice,17,18
+2026-11-28,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Char Kway Teow,51,55
+2026-11-28,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Chicken Rice,79,81
+2026-11-28,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fishball Noodles,43,46
+2026-11-28,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fried Bee Hoon,36,38
+2026-11-28,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Nasi Lemak,23,23
+2026-11-28,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Vegetarian Rice,36,39
+2026-11-28,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Char Kway Teow,40,40
+2026-11-28,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Chicken Rice,114,119
+2026-11-28,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fishball Noodles,58,60
+2026-11-28,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fried Bee Hoon,35,36
+2026-11-28,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Nasi Lemak,55,55
+2026-11-28,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Vegetarian Rice,44,44
+2026-11-28,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Char Kway Teow,10,11
+2026-11-28,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Chicken Rice,18,19
+2026-11-28,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fishball Noodles,15,16
+2026-11-28,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fried Bee Hoon,18,18
+2026-11-28,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Nasi Lemak,52,53
+2026-11-28,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Vegetarian Rice,17,18
+2026-11-28,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Char Kway Teow,47,48
+2026-11-28,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Chicken Rice,65,70
+2026-11-28,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fishball Noodles,36,37
+2026-11-28,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fried Bee Hoon,28,30
+2026-11-28,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Nasi Lemak,19,20
+2026-11-28,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Vegetarian Rice,37,37
+2026-11-28,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Char Kway Teow,41,41
+2026-11-28,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Chicken Rice,88,88
+2026-11-28,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fishball Noodles,45,46
+2026-11-28,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fried Bee Hoon,34,34
+2026-11-28,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Nasi Lemak,40,41
+2026-11-28,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Vegetarian Rice,40,43
+2026-11-29,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Char Kway Teow,13,14
+2026-11-29,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Chicken Rice,28,29
+2026-11-29,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fishball Noodles,17,18
+2026-11-29,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fried Bee Hoon,22,23
+2026-11-29,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Nasi Lemak,58,61
+2026-11-29,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Vegetarian Rice,16,16
+2026-11-29,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Char Kway Teow,52,53
+2026-11-29,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Chicken Rice,80,83
+2026-11-29,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fishball Noodles,45,47
+2026-11-29,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fried Bee Hoon,34,35
+2026-11-29,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Nasi Lemak,23,23
+2026-11-29,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Vegetarian Rice,36,39
+2026-11-29,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Char Kway Teow,43,46
+2026-11-29,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Chicken Rice,103,108
+2026-11-29,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fishball Noodles,50,53
+2026-11-29,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fried Bee Hoon,36,37
+2026-11-29,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Nasi Lemak,51,51
+2026-11-29,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Vegetarian Rice,43,44
+2026-11-29,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Char Kway Teow,12,13
+2026-11-29,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Chicken Rice,19,19
+2026-11-29,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fishball Noodles,16,16
+2026-11-29,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fried Bee Hoon,17,18
+2026-11-29,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Nasi Lemak,43,44
+2026-11-29,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Vegetarian Rice,15,15
+2026-11-29,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Char Kway Teow,48,52
+2026-11-29,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Chicken Rice,64,65
+2026-11-29,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fishball Noodles,33,35
+2026-11-29,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fried Bee Hoon,29,29
+2026-11-29,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Nasi Lemak,18,18
+2026-11-29,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Vegetarian Rice,38,40
+2026-11-29,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Char Kway Teow,40,40
+2026-11-29,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Chicken Rice,81,87
+2026-11-29,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fishball Noodles,42,45
+2026-11-29,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fried Bee Hoon,29,31
+2026-11-29,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Nasi Lemak,46,49
+2026-11-29,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Vegetarian Rice,41,43
+2026-11-30,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Char Kway Teow,13,13
+2026-11-30,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Chicken Rice,27,27
+2026-11-30,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fishball Noodles,19,21
+2026-11-30,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fried Bee Hoon,23,25
+2026-11-30,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Nasi Lemak,54,56
+2026-11-30,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Vegetarian Rice,16,17
+2026-11-30,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Char Kway Teow,48,52
+2026-11-30,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Chicken Rice,74,76
+2026-11-30,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fishball Noodles,34,35
+2026-11-30,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fried Bee Hoon,30,30
+2026-11-30,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Nasi Lemak,20,20
+2026-11-30,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Vegetarian Rice,30,30
+2026-11-30,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Char Kway Teow,36,39
+2026-11-30,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Chicken Rice,88,89
+2026-11-30,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fishball Noodles,38,38
+2026-11-30,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fried Bee Hoon,29,31
+2026-11-30,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Nasi Lemak,38,41
+2026-11-30,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Vegetarian Rice,32,33
+2026-11-30,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Char Kway Teow,12,12
+2026-11-30,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Chicken Rice,18,19
+2026-11-30,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fishball Noodles,16,17
+2026-11-30,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fried Bee Hoon,19,21
+2026-11-30,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Nasi Lemak,51,54
+2026-11-30,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Vegetarian Rice,16,16
+2026-11-30,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Char Kway Teow,41,43
+2026-11-30,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Chicken Rice,54,56
+2026-11-30,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fishball Noodles,32,33
+2026-11-30,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fried Bee Hoon,23,23
+2026-11-30,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Nasi Lemak,15,16
+2026-11-30,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Vegetarian Rice,28,29
+2026-11-30,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Char Kway Teow,30,32
+2026-11-30,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Chicken Rice,68,72
+2026-11-30,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fishball Noodles,35,36
+2026-11-30,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fried Bee Hoon,25,25
+2026-11-30,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Nasi Lemak,30,31
+2026-11-30,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Vegetarian Rice,31,31
+2026-12-01,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Char Kway Teow,13,14
+2026-12-01,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Chicken Rice,26,26
+2026-12-01,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fishball Noodles,18,19
+2026-12-01,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fried Bee Hoon,20,20
+2026-12-01,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Nasi Lemak,62,65
+2026-12-01,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Vegetarian Rice,17,17
+2026-12-01,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Char Kway Teow,45,45
+2026-12-01,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Chicken Rice,71,77
+2026-12-01,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fishball Noodles,35,36
+2026-12-01,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fried Bee Hoon,30,32
+2026-12-01,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Nasi Lemak,20,20
+2026-12-01,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Vegetarian Rice,34,34
+2026-12-01,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Char Kway Teow,35,35
+2026-12-01,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Chicken Rice,107,114
+2026-12-01,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fishball Noodles,46,46
+2026-12-01,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fried Bee Hoon,32,33
+2026-12-01,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Nasi Lemak,46,48
+2026-12-01,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Vegetarian Rice,36,39
+2026-12-01,Maxwell Food Centre,Mei Ling Noodles,Lunch,Chicken Rice,40,44
+2026-12-01,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Char Kway Teow,11,12
+2026-12-01,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Chicken Rice,18,18
+2026-12-01,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fishball Noodles,17,18
+2026-12-01,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fried Bee Hoon,17,17
+2026-12-01,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Nasi Lemak,43,44
+2026-12-01,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Vegetarian Rice,17,18
+2026-12-01,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Char Kway Teow,42,44
+2026-12-01,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Chicken Rice,60,65
+2026-12-01,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fishball Noodles,37,39
+2026-12-01,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fried Bee Hoon,25,26
+2026-12-01,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Nasi Lemak,17,17
+2026-12-01,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Vegetarian Rice,30,31
+2026-12-01,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Char Kway Teow,33,36
+2026-12-01,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Chicken Rice,81,84
+2026-12-01,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fishball Noodles,41,42
+2026-12-01,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fried Bee Hoon,26,28
+2026-12-01,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Nasi Lemak,36,36
+2026-12-01,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Vegetarian Rice,35,37
+2026-12-02,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Char Kway Teow,13,13
+2026-12-02,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Chicken Rice,27,28
+2026-12-02,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fishball Noodles,19,19
+2026-12-02,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fried Bee Hoon,21,22
+2026-12-02,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Nasi Lemak,58,63
+2026-12-02,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Vegetarian Rice,17,17
+2026-12-02,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Char Kway Teow,47,47
+2026-12-02,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Chicken Rice,71,71
+2026-12-02,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fishball Noodles,38,40
+2026-12-02,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fried Bee Hoon,30,31
+2026-12-02,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Nasi Lemak,20,21
+2026-12-02,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Vegetarian Rice,28,29
+2026-12-02,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Char Kway Teow,35,36
+2026-12-02,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Chicken Rice,91,91
+2026-12-02,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fishball Noodles,45,47
+2026-12-02,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fried Bee Hoon,32,35
+2026-12-02,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Nasi Lemak,44,48
+2026-12-02,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Vegetarian Rice,33,33
+2026-12-02,Maxwell Food Centre,Mei Ling Noodles,Lunch,Chicken Rice,42,46
+2026-12-02,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Char Kway Teow,11,12
+2026-12-02,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Chicken Rice,19,19
+2026-12-02,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fishball Noodles,15,15
+2026-12-02,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fried Bee Hoon,18,19
+2026-12-02,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Nasi Lemak,47,48
+2026-12-02,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Vegetarian Rice,16,17
+2026-12-02,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Char Kway Teow,40,42
+2026-12-02,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Chicken Rice,54,54
+2026-12-02,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fishball Noodles,32,32
+2026-12-02,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fried Bee Hoon,23,23
+2026-12-02,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Nasi Lemak,15,16
+2026-12-02,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Vegetarian Rice,31,33
+2026-12-02,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Char Kway Teow,30,32
+2026-12-02,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Chicken Rice,77,83
+2026-12-02,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fishball Noodles,38,40
+2026-12-02,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fried Bee Hoon,25,27
+2026-12-02,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Nasi Lemak,36,37
+2026-12-02,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Vegetarian Rice,35,35
+2026-12-03,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Char Kway Teow,12,13
+2026-12-03,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Chicken Rice,28,29
+2026-12-03,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fishball Noodles,18,19
+2026-12-03,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fried Bee Hoon,21,21
+2026-12-03,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Nasi Lemak,66,71
+2026-12-03,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Vegetarian Rice,17,17
+2026-12-03,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Char Kway Teow,45,46
+2026-12-03,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Chicken Rice,72,72
+2026-12-03,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fishball Noodles,38,39
+2026-12-03,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fried Bee Hoon,32,34
+2026-12-03,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Nasi Lemak,20,22
+2026-12-03,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Vegetarian Rice,31,32
+2026-12-03,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Char Kway Teow,40,42
+2026-12-03,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Chicken Rice,104,105
+2026-12-03,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fishball Noodles,47,50
+2026-12-03,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fried Bee Hoon,30,32
+2026-12-03,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Nasi Lemak,49,50
+2026-12-03,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Vegetarian Rice,32,32
+2026-12-03,Maxwell Food Centre,Mei Ling Noodles,Lunch,Chicken Rice,38,42
+2026-12-03,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Char Kway Teow,12,13
+2026-12-03,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Chicken Rice,19,20
+2026-12-03,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fishball Noodles,16,17
+2026-12-03,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fried Bee Hoon,18,19
+2026-12-03,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Nasi Lemak,49,49
+2026-12-03,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Vegetarian Rice,17,17
+2026-12-03,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Char Kway Teow,38,41
+2026-12-03,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Chicken Rice,47,47
+2026-12-03,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fishball Noodles,30,31
+2026-12-03,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fried Bee Hoon,25,25
+2026-12-03,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Nasi Lemak,13,14
+2026-12-03,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Vegetarian Rice,33,33
+2026-12-03,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Char Kway Teow,36,39
+2026-12-03,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Chicken Rice,79,81
+2026-12-03,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fishball Noodles,39,41
+2026-12-03,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fried Bee Hoon,28,29
+2026-12-03,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Nasi Lemak,37,37
+2026-12-03,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Vegetarian Rice,36,38
+2026-12-04,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Char Kway Teow,13,14
+2026-12-04,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Chicken Rice,25,26
+2026-12-04,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fishball Noodles,18,18
+2026-12-04,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Fried Bee Hoon,21,21
+2026-12-04,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Nasi Lemak,60,63
+2026-12-04,Maxwell Food Centre,Ah Seng Chicken Rice,Breakfast,Vegetarian Rice,17,18
+2026-12-04,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Char Kway Teow,49,52
+2026-12-04,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Chicken Rice,75,77
+2026-12-04,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fishball Noodles,42,44
+2026-12-04,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Fried Bee Hoon,33,35
+2026-12-04,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Nasi Lemak,23,25
+2026-12-04,Maxwell Food Centre,Ah Seng Chicken Rice,Dinner,Vegetarian Rice,35,36
+2026-12-04,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Char Kway Teow,40,43
+2026-12-04,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Chicken Rice,95,97
+2026-12-04,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fishball Noodles,46,48
+2026-12-04,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Fried Bee Hoon,31,31
+2026-12-04,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Nasi Lemak,45,46
+2026-12-04,Maxwell Food Centre,Ah Seng Chicken Rice,Lunch,Vegetarian Rice,37,38
+2026-12-04,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Char Kway Teow,11,11
+2026-12-04,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Chicken Rice,20,22
+2026-12-04,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fishball Noodles,16,16
+2026-12-04,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Fried Bee Hoon,17,18
+2026-12-04,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Nasi Lemak,49,53
+2026-12-04,Newton Food Centre,Uncle Tan's Kitchen,Breakfast,Vegetarian Rice,18,18
+2026-12-04,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Char Kway Teow,45,49
+2026-12-04,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Chicken Rice,57,61
+2026-12-04,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fishball Noodles,34,36
+2026-12-04,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Fried Bee Hoon,28,28
+2026-12-04,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Nasi Lemak,18,18
+2026-12-04,Newton Food Centre,Uncle Tan's Kitchen,Dinner,Vegetarian Rice,34,36
+2026-12-04,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Char Kway Teow,35,35
+2026-12-04,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Chicken Rice,83,88
+2026-12-04,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fishball Noodles,39,40
+2026-12-04,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Fried Bee Hoon,27,29
+2026-12-04,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Nasi Lemak,37,39
+2026-12-04,Newton Food Centre,Uncle Tan's Kitchen,Lunch,Vegetarian Rice,35,36
