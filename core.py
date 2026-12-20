@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 import plotly.express as px
-import streamlit as st
+import streamlit as html
 
 from data_model import (
     SALES_COLUMNS,
@@ -106,83 +106,83 @@ def load_public_feeds():
     errors = [holiday_error] if holiday_error else []
     kept = [
         event
-        for event in st.session_state.get("calendar_events", [])
+        for event in html.session_state.get("calendar_events", [])
         if event.get("source") != "MOM"
     ]
     if holidays:
-        st.session_state.calendar_events = kept + holidays
-    elif "calendar_events" not in st.session_state:
-        st.session_state.calendar_events = kept
+        html.session_state.calendar_events = kept + holidays
+    elif "calendar_events" not in html.session_state:
+        html.session_state.calendar_events = kept
 
-    st.session_state.weather_manual = False
-    st.session_state.weather_report = {}
-    st.session_state.weather_loaded_places = {}
-    st.session_state.weather_areas = {}
-    st.session_state.weather_sources = {}
-    st.session_state.weather_phrases = {}
-    st.session_state.weather_errors = {}
-    st.session_state.weather_checked = set()
-    for state_key in list(st.session_state.keys()):
+    html.session_state.weather_manual = False
+    html.session_state.weather_report = {}
+    html.session_state.weather_loaded_places = {}
+    html.session_state.weather_areas = {}
+    html.session_state.weather_sources = {}
+    html.session_state.weather_phrases = {}
+    html.session_state.weather_errors = {}
+    html.session_state.weather_checked = set()
+    for state_key in list(html.session_state.keys()):
         if str(state_key).startswith("staff_weather_"):
-            del st.session_state[state_key]
+            del html.session_state[state_key]
 
     today = singapore_today().isoformat()
     count = 0
     shared_error = ""
-    for centre_name in st.session_state.get("centres", {}):
+    for centre_name in html.session_state.get("centres", {}):
         choice, area, source, error, phrase = fetch_weather_for_place(centre_name, today)
         place_key = centre_name + "|" + today
         if area:
-            st.session_state.weather_areas[centre_name] = area
+            html.session_state.weather_areas[centre_name] = area
         if phrase:
-            st.session_state.weather_phrases[place_key] = phrase
+            html.session_state.weather_phrases[place_key] = phrase
         if choice:
-            st.session_state.weather_loaded_places[place_key] = choice
-            st.session_state.weather_sources[place_key] = source
+            html.session_state.weather_loaded_places[place_key] = choice
+            html.session_state.weather_sources[place_key] = source
             count += 1
         elif error:
-            st.session_state.weather_errors[place_key] = error
+            html.session_state.weather_errors[place_key] = error
             shared_error = error
     if shared_error:
         errors.append(shared_error)
-    selected = st.session_state.get("selected_centre")
+    selected = html.session_state.get("selected_centre")
     if selected:
-        choice = st.session_state.weather_loaded_places.get(selected + "|" + today)
+        choice = html.session_state.weather_loaded_places.get(selected + "|" + today)
         if choice:
-            st.session_state.weather_report[today] = choice
-    st.session_state.public_notes = []
-    st.session_state.public_errors = errors
+            html.session_state.weather_report[today] = choice
+    html.session_state.public_notes = []
+    html.session_state.public_errors = errors
     return len(holidays), count
 
 
 def ensure_place_weather(centre_name, day_text):
-    if st.session_state.get("weather_manual"):
+    if html.session_state.get("weather_manual"):
         return
     place_key = str(centre_name) + "|" + str(day_text)
-    loaded = st.session_state.setdefault("weather_loaded_places", {})
-    phrases = st.session_state.setdefault("weather_phrases", {})
+    loaded = html.session_state.setdefault("weather_loaded_places", {})
+    phrases = html.session_state.setdefault("weather_phrases", {})
     saved_phrase = phrases.get(place_key, "")
     has_times = " from " in saved_phrase or saved_phrase.lower().endswith("all day")
-    has_area = bool(st.session_state.get("weather_areas", {}).get(centre_name))
+    has_area = bool(html.session_state.get("weather_areas", {}).get(centre_name))
     if place_key in loaded and has_times and has_area:
-        st.session_state.weather_report[day_text] = loaded[place_key]
+        html.session_state.weather_report[day_text] = loaded[place_key]
         return
-    checked = st.session_state.setdefault("weather_checked", set())
+    checked = html.session_state.setdefault("weather_checked", set())
     if place_key in checked:
         return
     checked.add(place_key)
     choice, area, source, error, phrase = fetch_weather_for_place(centre_name, day_text)
     if area:
-        st.session_state.setdefault("weather_areas", {})[centre_name] = area
+        html.session_state.setdefault("weather_areas", {})[centre_name] = area
     if phrase:
-        st.session_state.setdefault("weather_phrases", {})[place_key] = phrase
+        html.session_state.setdefault("weather_phrases", {})[place_key] = phrase
     if choice:
         loaded[place_key] = choice
-        st.session_state.weather_report[day_text] = choice
-        st.session_state.setdefault("weather_sources", {})[place_key] = source
+        html.session_state.weather_report[day_text] = choice
+        html.session_state.setdefault("weather_sources", {})[place_key] = source
         return
     if error:
-        st.session_state.setdefault("weather_errors", {})[place_key] = error
+        html.session_state.setdefault("weather_errors", {})[place_key] = error
 
 
 def load_starting_sales():
@@ -202,114 +202,114 @@ def empty_centre():
 
 def ensure_session_state():
     """Create the app memory the first time this browser session opens."""
-    if st.session_state.get("app_ready"):
+    if html.session_state.get("app_ready"):
         return
 
     default_day, used_demo_day = choose_default_day()
     sales, errors, _warnings = load_starting_sales()
 
-    st.session_state.menu_items = demo_menu()
-    st.session_state.centres = demo_centres()
-    st.session_state.meal_periods = list(STANDARD_MEALS)
-    st.session_state.historical_sales = sales
-    st.session_state.sample_load_errors = errors
-    st.session_state.daily_records = empty_daily()
+    html.session_state.menu_items = demo_menu()
+    html.session_state.centres = demo_centres()
+    html.session_state.meal_periods = list(STANDARD_MEALS)
+    html.session_state.historical_sales = sales
+    html.session_state.sample_load_errors = errors
+    html.session_state.daily_records = empty_daily()
 
     # Centre-wide reports stay in their own table. Do not mix them with stall plates.
-    st.session_state.centre_waste_log = empty_centre()
-    st.session_state.data_source = "sample"
-    st.session_state.used_demo_day = used_demo_day
-    st.session_state.editor_version = 0
-    st.session_state.menu_version = 0
-    st.session_state.form_version = 0
-    st.session_state.reload_version = 0
-    st.session_state.history_upload_version = 0
-    st.session_state.menu_upload_version = 0
-    st.session_state.daily_upload_version = 0
-    st.session_state.centre_upload_version = 0
-    st.session_state.notice = None
+    html.session_state.centre_waste_log = empty_centre()
+    html.session_state.data_source = "sample"
+    html.session_state.used_demo_day = used_demo_day
+    html.session_state.editor_version = 0
+    html.session_state.menu_version = 0
+    html.session_state.form_version = 0
+    html.session_state.reload_version = 0
+    html.session_state.history_upload_version = 0
+    html.session_state.menu_upload_version = 0
+    html.session_state.daily_upload_version = 0
+    html.session_state.centre_upload_version = 0
+    html.session_state.notice = None
 
-    first_centre = next(iter(st.session_state.centres))
-    st.session_state.selected_centre = first_centre
-    st.session_state.selected_stall = st.session_state.centres[first_centre][0]
-    st.session_state.selected_date = default_day
-    st.session_state.selected_meal = "Lunch"
-    st.session_state.safety_buffer = 5
-    st.session_state.ml_n_trees = 80
-    st.session_state.rice_standard_grams = 150
-    st.session_state.rice_start_grams = 120
-    st.session_state.weather_report = {}
-    st.session_state.weather_manual = False
-    st.session_state.weather_loaded_places = {}
-    st.session_state.weather_areas = {}
-    st.session_state.weather_sources = {}
-    st.session_state.weather_phrases = {}
-    st.session_state.weather_errors = {}
-    st.session_state.weather_checked = set()
-    st.session_state.calendar_events = []
-    st.session_state.public_notes = []
-    st.session_state.public_errors = []
+    first_centre = next(iter(html.session_state.centres))
+    html.session_state.selected_centre = first_centre
+    html.session_state.selected_stall = html.session_state.centres[first_centre][0]
+    html.session_state.selected_date = default_day
+    html.session_state.selected_meal = "Lunch"
+    html.session_state.safety_buffer = 5
+    html.session_state.ml_n_trees = 80
+    html.session_state.rice_standard_grams = 150
+    html.session_state.rice_start_grams = 120
+    html.session_state.weather_report = {}
+    html.session_state.weather_manual = False
+    html.session_state.weather_loaded_places = {}
+    html.session_state.weather_areas = {}
+    html.session_state.weather_sources = {}
+    html.session_state.weather_phrases = {}
+    html.session_state.weather_errors = {}
+    html.session_state.weather_checked = set()
+    html.session_state.calendar_events = []
+    html.session_state.public_notes = []
+    html.session_state.public_errors = []
     load_public_feeds()
-    st.session_state.default_operator = ""
-    st.session_state.centre_note = ""
+    html.session_state.default_operator = ""
+    html.session_state.centre_note = ""
 
-    st.session_state.owner_start = default_day
-    st.session_state.owner_end = default_day
-    st.session_state.owner_centre = "All"
-    st.session_state.owner_stall = "All"
-    st.session_state.owner_meal = "All"
-    st.session_state.owner_all_dates = False
+    html.session_state.owner_start = default_day
+    html.session_state.owner_end = default_day
+    html.session_state.owner_centre = "All"
+    html.session_state.owner_stall = "All"
+    html.session_state.owner_meal = "All"
+    html.session_state.owner_all_dates = False
 
-    st.session_state.waste_start = default_day
-    st.session_state.waste_end = default_day
-    st.session_state.waste_centre = "All"
-    st.session_state.waste_stall = "All"
-    st.session_state.waste_meal = "All"
-    st.session_state.waste_all_dates = False
+    html.session_state.waste_start = default_day
+    html.session_state.waste_end = default_day
+    html.session_state.waste_centre = "All"
+    html.session_state.waste_stall = "All"
+    html.session_state.waste_meal = "All"
+    html.session_state.waste_all_dates = False
 
-    st.session_state.centre_form_centre = first_centre
-    st.session_state.centre_form_date = default_day
-    st.session_state.centre_form_meal = "Full Day"
-    st.session_state.centre_form_kg = 0.0
-    st.session_state.centre_form_operator = ""
-    st.session_state.centre_form_notes = ""
-    st.session_state.centre_view_centre = "All"
+    html.session_state.centre_form_centre = first_centre
+    html.session_state.centre_form_date = default_day
+    html.session_state.centre_form_meal = "Full Day"
+    html.session_state.centre_form_kg = 0.0
+    html.session_state.centre_form_operator = ""
+    html.session_state.centre_form_notes = ""
+    html.session_state.centre_view_centre = "All"
 
-    st.session_state.app_ready = True
+    html.session_state.app_ready = True
     retrain_model()
 
 
 def repair_selection():
     """Keep the chosen centre, stall and meal on the lists."""
-    centres = st.session_state.centres
+    centres = html.session_state.centres
     if not centres:
-        st.session_state.centres = {"My Hawker Centre": ["My stall"]}
-        centres = st.session_state.centres
-    if st.session_state.selected_centre not in centres:
-        st.session_state.selected_centre = next(iter(centres))
-    stalls = centres[st.session_state.selected_centre]
+        html.session_state.centres = {"My Hawker Centre": ["My stall"]}
+        centres = html.session_state.centres
+    if html.session_state.selected_centre not in centres:
+        html.session_state.selected_centre = next(iter(centres))
+    stalls = centres[html.session_state.selected_centre]
     if not stalls:
         stalls = ["My stall"]
-        centres[st.session_state.selected_centre] = stalls
-    if st.session_state.selected_stall not in stalls:
-        st.session_state.selected_stall = stalls[0]
-    if st.session_state.selected_meal not in st.session_state.meal_periods:
-        st.session_state.selected_meal = st.session_state.meal_periods[0]
-    if st.session_state.centre_form_centre not in centres:
-        st.session_state.centre_form_centre = next(iter(centres))
-    if st.session_state.centre_form_meal not in st.session_state.meal_periods:
-        st.session_state.centre_form_meal = st.session_state.meal_periods[0]
+        centres[html.session_state.selected_centre] = stalls
+    if html.session_state.selected_stall not in stalls:
+        html.session_state.selected_stall = stalls[0]
+    if html.session_state.selected_meal not in html.session_state.meal_periods:
+        html.session_state.selected_meal = html.session_state.meal_periods[0]
+    if html.session_state.centre_form_centre not in centres:
+        html.session_state.centre_form_centre = next(iter(centres))
+    if html.session_state.centre_form_meal not in html.session_state.meal_periods:
+        html.session_state.centre_form_meal = html.session_state.meal_periods[0]
     view_choices = ["All"] + list(centres.keys())
-    if st.session_state.centre_view_centre not in view_choices:
-        st.session_state.centre_view_centre = "All"
+    if html.session_state.centre_view_centre not in view_choices:
+        html.session_state.centre_view_centre = "All"
 
 
 def retrain_model():
     """Train again from the sales table currently in memory."""
     try:
         bundle, status = train_demand_model(
-            st.session_state.historical_sales,
-            int(st.session_state.ml_n_trees),
+            html.session_state.historical_sales,
+            int(html.session_state.ml_n_trees),
         )
     except Exception as error:
         bundle = None
@@ -320,8 +320,8 @@ def retrain_model():
             "items_in_training": [],
             "message": f"The model could not be trained. {error}",
         }
-    st.session_state.model_bundle = bundle
-    st.session_state.model_status = status
+    html.session_state.model_bundle = bundle
+    html.session_state.model_status = status
 
 
 def upsert_daily(frame, new_rows):
@@ -386,24 +386,24 @@ def filter_records(frame, start_date, end_date, centre, stall, meal, all_dates):
 def stall_choices(centre_name):
     choices = ["All"]
     if centre_name == "All":
-        for stalls in st.session_state.centres.values():
+        for stalls in html.session_state.centres.values():
             for stall in stalls:
                 if stall not in choices:
                     choices.append(stall)
     else:
-        for stall in st.session_state.centres.get(centre_name, []):
+        for stall in html.session_state.centres.get(centre_name, []):
             choices.append(stall)
     return choices
 
 
 def menu_lookup():
-    return {item["name"]: item for item in st.session_state.menu_items}
+    return {item["name"]: item for item in html.session_state.menu_items}
 
 
 def order_by_menu(frame, column):
     if frame.empty:
         return frame
-    order = [item["name"] for item in st.session_state.menu_items]
+    order = [item["name"] for item in html.session_state.menu_items]
     extra = [name for name in frame[column].tolist() if name not in order]
     rank = {name: index for index, name in enumerate(order + extra)}
     ordered = frame.copy()
@@ -590,33 +590,33 @@ def ensure_option(key, options):
     """Keep a select box on a choice that still exists."""
     if not options:
         return
-    if st.session_state.get(key) not in options:
-        st.session_state[key] = options[0]
+    if html.session_state.get(key) not in options:
+        html.session_state[key] = options[0]
 
 
 def render_record_filters(prefix):
-    centres = ["All"] + list(st.session_state.centres.keys())
-    meals = ["All"] + list(st.session_state.meal_periods)
-    if st.session_state[f"{prefix}_centre"] not in centres:
-        st.session_state[f"{prefix}_centre"] = "All"
-    if st.session_state[f"{prefix}_meal"] not in meals:
-        st.session_state[f"{prefix}_meal"] = "All"
+    centres = ["All"] + list(html.session_state.centres.keys())
+    meals = ["All"] + list(html.session_state.meal_periods)
+    if html.session_state[f"{prefix}_centre"] not in centres:
+        html.session_state[f"{prefix}_centre"] = "All"
+    if html.session_state[f"{prefix}_meal"] not in meals:
+        html.session_state[f"{prefix}_meal"] = "All"
 
-    c1, c2, c3, c4, c5 = st.columns(5)
+    c1, c2, c3, c4, c5 = html.columns(5)
     with c1:
-        start_date = st.date_input("From date", key=f"{prefix}_start")
+        start_date = html.date_input("From date", key=f"{prefix}_start")
     with c2:
-        end_date = st.date_input("To date", key=f"{prefix}_end")
+        end_date = html.date_input("To date", key=f"{prefix}_end")
     with c3:
-        centre = st.selectbox("Hawker Centre", centres, key=f"{prefix}_centre")
+        centre = html.selectbox("Hawker Centre", centres, key=f"{prefix}_centre")
     stall_options = stall_choices(centre)
-    if st.session_state[f"{prefix}_stall"] not in stall_options:
-        st.session_state[f"{prefix}_stall"] = stall_options[0]
+    if html.session_state[f"{prefix}_stall"] not in stall_options:
+        html.session_state[f"{prefix}_stall"] = stall_options[0]
     with c4:
-        stall = st.selectbox("Stall", stall_options, key=f"{prefix}_stall")
+        stall = html.selectbox("Stall", stall_options, key=f"{prefix}_stall")
     with c5:
-        meal = st.selectbox("Meal period", meals, key=f"{prefix}_meal")
-    all_dates = st.checkbox("Show all saved days", key=f"{prefix}_all_dates")
+        meal = html.selectbox("Meal period", meals, key=f"{prefix}_meal")
+    all_dates = html.checkbox("Show all saved days", key=f"{prefix}_all_dates")
     return start_date, end_date, centre, stall, meal, all_dates
 
 
@@ -882,20 +882,20 @@ def sales_template_frame():
 
 def apply_daily_upload(clean, mode):
     if mode == "replace":
-        st.session_state.daily_records = upsert_daily(empty_daily(), clean.to_dict("records"))
+        html.session_state.daily_records = upsert_daily(empty_daily(), clean.to_dict("records"))
     else:
-        st.session_state.daily_records = upsert_daily(
-            st.session_state.daily_records,
+        html.session_state.daily_records = upsert_daily(
+            html.session_state.daily_records,
             clean.to_dict("records"),
         )
-    st.session_state.editor_version += 1
+    html.session_state.editor_version += 1
 
 
 def apply_centre_upload(clean, mode):
     if mode == "replace":
         working = empty_centre()
     else:
-        working = st.session_state.centre_waste_log
+        working = html.session_state.centre_waste_log
     for row in clean.to_dict("records"):
         working, _replaced = upsert_centre(working, row)
-    st.session_state.centre_waste_log = working
+    html.session_state.centre_waste_log = working

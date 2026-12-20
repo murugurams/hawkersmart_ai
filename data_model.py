@@ -193,7 +193,6 @@ def standardise_sales_columns(raw_df):
 
 def clean_sales_dataframe(raw_df):
     """Check a sales table.
-
     Returns (clean_df, errors, warnings).
     Bad rows are listed in errors and are left out.
     Good rows stay. Missing stall or meal names get a clear default.

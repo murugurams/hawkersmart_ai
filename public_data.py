@@ -24,7 +24,8 @@ SINGAPORE_LATITUDE = 1.3521
 SINGAPORE_LONGITUDE = 103.8198
 HOT_CELSIUS = 34
 SINGAPORE = timezone(timedelta(hours=8))
-# Used only when the hawker-centre map cannot be downloaded.
+
+# Used only for demo purpose
 FALLBACK_PLACES = (
     {
         "name": "Maxwell Food Centre",
@@ -246,7 +247,26 @@ def _plain_name(value):
 
 
 def centre_place(centre_name):
-    """Address and coordinates for one hawker centre. None when the map has no match."""
+    """Address and coordinates for one hawker ceParticipants have to submit a video presentation and project that addresses at least 1 of 4 topics from the United Nations Sustainable Development Goals as listed on the competition website. Be as creative and innovative as you like! If you need some inspiration, here are some ideas to help you.
+
+The video has to be a minimum of 1 minute and should not exceed 3 minutes. The video can be edited, if needed.
+
+The video should show the participant’s face and code, and guide us through your project. It should cover the following:
+
+Describe your project and codes
+What inspired you to make it?
+What is the purpose of your project?
+Video Tips:
+
+It is recommended to perform a one-take with Zoom, which allows you to simultaneously record your face and your screen. You may access our guide to recording a video presentation by clicking here.
+Alternatively, you can also use your screen recorder tool, a webcam or even stitch together videos made with your phone or DSLR.
+Whether you use Zoom / Screen Recording / Webcam / Phone / DSLR - it's up to you and your creativity! For inspiration, you may also refer to the 2025/26 winning projects of the Junior, Senior & Master categories.
+Project Submission Tips:
+
+Python OR HTML/CSS/Javascript: All projects are to be hosted on Replit or Google Colab. Kindly submit the Replit / Google Colab project link. Please ensure that the Google Colab file is viewable to anyone with the link.
+App Inventor: Please ‘Export selected project to computer’ and submit the downloaded .aia file for your App Inventor project.
+Scratch: Please share your project and submit the Scratch project link.
+IMPORTANT: The project submitted should be original, not copied or remixed from other programmers or AI tools such as ChatGPT without tweaks or edits. Plagiarised projects will be penalised!ntre. None when the map has no match."""
     query = _plain_name(centre_name)
     if query == "":
         return None

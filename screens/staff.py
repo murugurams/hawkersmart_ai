@@ -443,13 +443,7 @@ def render_staff():
         weather = "Sunny"
     st.session_state.weather_report[weather_day] = weather
     area = st.session_state.get("weather_areas", {}).get(centre, "") or centre
-    if hour_label:
-        st.caption(
-            f"The green box is the current hour. Cooking numbers for today use {hour_label}. "
-            "Past hours already happened. Next hours are the forecast."
-        )
-    else:
-        st.text(weather_report_line(area, shown or weather, weather))
+
     weather_error = st.session_state.weather_errors.get(place_key)
     loaded_places = st.session_state.get("weather_loaded_places", {})
     if weather_error and place_key not in loaded_places:
@@ -491,7 +485,6 @@ def render_staff():
     if predictions:
         st.dataframe(style_prediction_table(table), hide_index=True, height=320)
 
-    render_rice_service(predictions, centre, stall, chosen_date, meal)
 
     st.subheader("Record Today's Food Preparation and Sales")
     if not predictions:

@@ -1,16 +1,15 @@
 """HawkerSmart — predict, prevent, measure and reward.
 
-    This is a Prototyping Streamlit app for hawker food-waste management.
-It suggests how many plates to cook, then records what was sold and what was left.
+This is a Prototyping Streamlit app for hawker food-waste management.
+It predicts and suggests how many plates to cook, then records what was sold and what was left.
 
-The app uses Python, Streamlit, Pandas, NumPy, scikit-learn and Plotly.
+The app uses Python programming, Streamlit, Pandas, NumPy, scikit-learn and Plotly.
 It does not use a database. Tables live in memory while the app is open, and in CSV files when you download them.
 
-Staff, owner, and centre operator each live in their own module under screens/.
-Shared memory lives in core.py. Shared helpers live in helpers.py.
+Staff, owner, and hawker center operator each live in their own module under screens.
 """
 
-import streamlit as st
+import streamlit as html
 
 from core import ensure_session_state, repair_selection
 from helpers import inject_css
@@ -20,7 +19,7 @@ from screens.settings import render_settings
 from screens.staff import render_staff
 from screens.waste import render_waste
 
-st.set_page_config(
+html.set_page_config(
     page_title="HawkerSmart - Food Waste management",
     page_icon="🍜",
     layout="wide",
@@ -29,7 +28,7 @@ st.set_page_config(
 
 
 def render_header():
-    st.markdown(
+    html.markdown(
         """
         <div class="app-header">
             <div class="app-icon">  </div>
@@ -42,19 +41,18 @@ def render_header():
 
 
 def main():
-
     inject_css()
     ensure_session_state()
     repair_selection()
     render_header()
 
-    staff_tab, owner_tab, operator_tab, waste_tab, settings_tab = st.tabs(
+    staff_tab, owner_tab, operator_tab, waste_tab, settings_tab = html.tabs(
         [
             "👩‍🍳 Staff Dashboard",
             "📊 Owner Dashboard",
             "🏢 Centre Operator",
             "♻️ Waste Analysis",
-            "⚙️ Settings",
+            "⚙️ Stall Settings",
         ]
     )
     with staff_tab:
